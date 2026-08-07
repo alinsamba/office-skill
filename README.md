@@ -45,9 +45,10 @@ When a task spans two file types (e.g. "pull the table from this PDF into a form
 ```
 office-suite/
 ├── README.md          (this file)
-├── docx/   SKILL.md + scripts/ + LICENSE.txt
-├── pdf/    SKILL.md + REFERENCE.md + FORMS.md + scripts/ + LICENSE.txt
-├── pptx/   SKILL.md + scripts/ + LICENSE.txt
-├── xlsx/   SKILL.md + scripts/ + LICENSE.txt
-└── csv/    SKILL.md + LICENSE.txt
+├── office-suite.md          
+├── docx/   SKILL.md + scripts/
+├── pdf/    SKILL.md + REFERENCE.md + FORMS.md + scripts/
+├── pptx/   SKILL.md + scripts/
+├── xlsx/   SKILL.md + scripts/
+└── csv/    SKILL.md
 ```
