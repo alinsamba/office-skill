@@ -1,6 +1,6 @@
 # Office Suite Skills
 
-A bundle of five skills covering the file types most office/document work touches. Each skill is self-contained (`SKILL.md` + any `scripts/`, reference docs, and its own `LICENSE.txt`) and can be dropped independently into a skills directory — installing all five just means you never have to think about which one applies before starting a task with mixed file types.
+A bundle of five skills covering the file types most office/document work touches. Each skill is self-contained (`SKILL.md` + any `scripts/` and reference docs) and can be dropped independently into a skills directory — installing all five just means you never have to think about which one applies before starting a task with mixed file types.
 
 | Folder | Covers | Deliverable stays as |
 |---|---|---|
